@@ -8,6 +8,7 @@ public class Examen {
         final String ESTILO_PERSONAJE = ("<0>");
         String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
         String[] materiales = { "suelo", "pared", "agua", "árbol" };
+        boolean Estajugando = true;
 
         int[][] mundo = {
                 { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -44,6 +45,12 @@ public class Examen {
                         0, 0, 0, 0, 0, 0 }
 
         };
+
+        do {
+
+            
+            
+        } while (!Estajugando);
 
     
 
