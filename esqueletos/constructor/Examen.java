@@ -2,6 +2,8 @@ import java.util.Scanner;
 
 public class Examen {
     public static void main(String[] args) {
+        final int [] PosicionPersonaje = {10,10};
+        final String ESTILO_PERSONAJE =  ("<0>");
 
        int[][] mundo = {
                 { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
@@ -37,4 +39,5 @@ public class Examen {
         System.out.print("\000[H\000[0J");
         System.out.flush();
     }
+
 }
