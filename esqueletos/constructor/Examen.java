@@ -48,7 +48,7 @@ public class Examen {
         };
 
         do {
-
+            
             limpiarPantalla();
             imprimirMundo(mundo, POSICIONPERSONAJE, mosaicos, ESTILO_PERSONAJE);
             moverJugador(POSICIONPERSONAJE, mundo, filas, columnas);
@@ -103,7 +103,11 @@ public class Examen {
     }
 
 
-    
+    static void Mostrarmaterial ( String[] materiales){
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Escoge material > 0=suelo 1=pared 2=agua 3=arbol");
+        
+    }
 }
 
 
